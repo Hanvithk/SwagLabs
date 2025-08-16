@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="api_automation.ApiPutMethod">
+        <methods>
+          <include name="passing_empty_body"/>
+          <include name="User_id_validation_with_getcall"/>
+          <include name="missing_job"/>
+          <include name="passing_Non_Existing_User_id"/>
+          <include name="missing_name"/>
+        </methods>
+      </class> <!-- api_automation.ApiPutMethod -->
+      <class name="api_automation.ApiPostMethod">
+        <methods>
+          <include name="passing_different_name"/>
+          <include name="passing_special_characters_body"/>
+          <include name="passing_different_job"/>
+          <include name="passing_worng_endoin"/>
+          <include name="passing_200_status_code"/>
+          <include name="missing_job_name"/>
+        </methods>
+      </class> <!-- api_automation.ApiPostMethod -->
+      <class name="api_automation.ApiDeleteMethod">
+        <methods>
+          <include name="user_validation_using_getcall"/>
+        </methods>
+      </class> <!-- api_automation.ApiDeleteMethod -->
+      <class name="api_automation.ApiGetMethod">
+        <methods>
+          <include name="using_wrongheaders"/>
+          <include name="not_passingthe_x_Api_key_Header"/>
+        </methods>
+      </class> <!-- api_automation.ApiGetMethod -->
+      <class name="api_automation.ApiPostMethod_TokenApi">
+        <methods>
+          <include name="missing_the_email"/>
+          <include name="invalid_email_formate"/>
+          <include name="passing_the_wrong_password"/>
+          <include name="passing_the_emapty_email_password"/>
+          <include name="missing_the_password"/>
+        </methods>
+      </class> <!-- api_automation.ApiPostMethod_TokenApi -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

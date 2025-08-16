@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="api_automation.ApiGetMethod"/>
+      <class name="api_automation.ApiGetMethod2"/>
+      <class name="api_automation.ApiPostMethod"/>
+      <class name="api_automation.ApiPutMethod"/>
+      <class name="api_automation.ApiDeleteMethod"/>
+      <class name="api_automation.ApiPostMethod_TokenApi"/>
+      <class name="testAutomationFramework.org.testAutomationFramework.AppTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
